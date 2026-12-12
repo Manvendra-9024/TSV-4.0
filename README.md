@@ -1,5 +1,3 @@
-# TSV-4.0
-VERSION 04 OF THE WEBSITE OF THE COMPANY
 the-sixth-vision/
 │
 ├── index.php
